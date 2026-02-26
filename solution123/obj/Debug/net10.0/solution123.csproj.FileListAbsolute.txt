@@ -1,0 +1,15 @@
+/Users/ai/Desktop/cs/solution123/solution123/bin/Debug/net10.0/solution123
+/Users/ai/Desktop/cs/solution123/solution123/bin/Debug/net10.0/solution123.deps.json
+/Users/ai/Desktop/cs/solution123/solution123/bin/Debug/net10.0/solution123.runtimeconfig.json
+/Users/ai/Desktop/cs/solution123/solution123/bin/Debug/net10.0/solution123.dll
+/Users/ai/Desktop/cs/solution123/solution123/bin/Debug/net10.0/solution123.pdb
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/solution123.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/solution123.AssemblyInfoInputs.cache
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/solution123.AssemblyInfo.cs
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/solution123.csproj.CoreCompileInputs.cache
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/solution123.dll
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/refint/solution123.dll
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/solution123.pdb
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/solution123.genruntimeconfig.cache
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/ref/solution123.dll
+/Users/ai/Desktop/cs/solution123/solution123/obj/Debug/net10.0/solution123.sourcelink.json
